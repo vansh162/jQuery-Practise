@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            color: white;
+            box-sizing: border-box;
+            margin: 0%;
+            padding: 0%;
+        }
+        body{
+            height: 695px;
+            border: 1px solid black;
+        }
+        button{
+            cursor:pointer;
+            border-radius: 50%;
+            height: 100px;
+            width: 100px;
+            border: 0px ;
+        }
+        footer{
+            margin: auto;
+            border: 1px solid black;
+            display: flex;
+            justify-content: space-between;
+            border-radius: 10px;
+            background-color:blanchedalmond;
+            width: 800px;
+            margin-top: 540px;
+            padding: 10px;
+        }
+        .one{
+            background-color: red;
+            font-weight: 600;
+        }
+        .two{
+            background-color: blue;
+            font-weight: 600;
+        }
+        .three{
+            background-color: green;
+            font-weight: 600;
+        }
+        .four{
+            background-color: yellow;
+            font-weight: 600;
+        }
+        .five{
+            background-color: black;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <section></section>
+    </main>
+    <footer>
+        <button class="one">RED</button>
+        <button class="two">BLUE</button>
+        <button class="three">GREEN</button>
+        <button class="four">YELLOW</button>
+        <button class="five">BLACK</button>
+    </footer>
+</body>
+</html>
+
+<!-- -------------------------------------------------jq cdn link---------------------------------- -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+<!-- -------------------------------------------------jq script------------------------------------- -->
+
+<script>
+    $(document).ready(function(){
+
+        // btn color changing comand
+
+        $(".one").click(function(){
+            $("body").css("backgroundColor","red")
+        })
+        $(".two").click(function(){
+            $("body").css("backgroundColor","blue")
+        })
+        $(".three").click(function(){
+            $("body").css("backgroundColor","green")
+        })
+        $(".four").click(function(){
+            $("body").css("backgroundColor","yellow")
+        })
+        $(".five").click(function(){
+            $("body").css("backgroundColor","black")
+        })
+
+        // mouse enter and leave comand
+
+        $("footer").mouseenter(function(){
+            $(this).css("backgroundColor","blueviolet")
+        })
+        $("footer").mouseleave(function(){
+            $(this).css("backgroundColor","blanchedalmond")
+        })
+
+        // right click pr color change
+
+        $("body").dblclick(function(){
+            $(this).css("backgroundColor","white")
+        })
+    })
+</script>

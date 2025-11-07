@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JQ</title>
+</head>
+<body>
+    <button class="one">Submit</button>
+    <h1>heyyyyy</h1>
+    <button>dwesdrtf</button>
+    <button>dwesdrtf</button>
+    <button>dwesdrtf</button>
+    <button>dwesdrtf</button>
+</body>
+</html>
+
+<!-- -----------------------------------------------------JQ cdn link----------------------------------------- -->
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+<!-- --------------------------------------------script of JQ--------------------------------------- -->
+
+<script>
+    $(document).ready(function(){
+
+        $(".one").click(function(){
+            alert("hello alert");
+            console.log("vanshhhhhhhhhh");
+        })
+
+        // var a=$("h1").text();
+        // console.log(a);
+        //     OR
+        console.log($("h1").text("demooooooooo"));
+
+        $("button").click(function(){
+            $(this).css("background-color","blue");
+            $(this).css("color","yellow");
+        })
+    })
+</script>

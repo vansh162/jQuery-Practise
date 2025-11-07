@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- -------------slick js link--------------------------- -->
+    <link rel="stylesheet" href="slick-1.8.1/slick/slick-theme.css">
+    <link rel="stylesheet" href="slick-1.8.1/slick/slick.css">
+  
+    <!-- ---------------------slick css link----------------------------- -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+
+    <style>
+        body{
+            background-color: black;
+        }
+        img{
+          width: 500px;
+          height: 300px;
+          margin: auto;
+        }
+       
+    </style>
+</head>
+<body>
+    <div class="single-item">
+        <div>
+            <img src="https://images.pexels.com/photos/18953419/pexels-photo-18953419/free-photo-of-porsche-911-carrera-driving-on-city-street.jpeg?auto=compress&cs=tinysrgb&w=600" alt="">
+        </div>
+        <div>
+            <img src="https://images.pexels.com/photos/19302257/pexels-photo-19302257/free-photo-of-porsche.jpeg?auto=compress&cs=tinysrgb&w=600" alt="">
+        </div>
+        <div>
+            <img src="https://images.pexels.com/photos/18797214/pexels-photo-18797214/free-photo-of-rally-legend-porsche-2023.jpeg?auto=compress&cs=tinysrgb&w=600" alt="">
+        </div>
+        <div>
+            <img src="https://images.pexels.com/photos/18617947/pexels-photo-18617947/free-photo-of-rear-light-of-retro-porsche.jpeg?auto=compress&cs=tinysrgb&w=600" alt="">
+        </div>
+    </div>
+</body>
+</html>
+
+<!-- -------------------------------------------------jq cdn link---------------------------------- -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+<script type="text/javascript" src="slick-1.8.1/slick/slick.min.js"></script>
+
+<!-- -------------------------------------------------jq script------------------------------------- -->
+
+<script>
+    $(document).ready(function(){
+
+        $(".single-item").slick();
+
+    })
+</script>

@@ -1,0 +1,202 @@
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+body{
+    background-color: black;
+    color: white;
+}
+img{
+    border-radius: 10px;
+}
+/* ---------header css start--------------- */
+header{
+    display: flex;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+.fa-bars{
+   font-size: 20px;
+}
+.mainLogo{
+    height: 120px;
+    width: 200px;
+    margin-top: -50px;
+}
+.search{
+    font-weight: bolder;
+    width: 500px;
+    height: 30px;
+    margin-left: 300px;
+    background-color: black;
+    border: 1px solid white;
+    color: white;
+    border-radius: 20px;
+}
+.fa-magnifying-glass{
+    position: absolute;
+    margin-left: -30px;
+    margin-top: 7px;
+}
+.fa-microphone{
+   margin-left: 20px;
+   margin-top: 7px;
+}
+.navlogos{
+    display: flex;
+    margin-left: 20%;
+    gap: 70%;
+}
+/* -------------end of header css-------------- */
+/* ---------------main section css---------------- */
+/* side bar mainnn */
+.sidebarmain{
+position: absolute;
+background-color: black;
+width: 200px;
+height: 550px;
+z-index: 5;
+display: none;
+overflow: scroll;
+}
+.one{
+    font-size: 20px;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+
+.section{
+    display: flex;
+}
+.iframe{
+    margin-left: 100px;
+    margin-top: 10px;
+}
+.myimg{ 
+    position: absolute;
+    width:864px;
+    height:515px;
+    margin-left:-860px;
+    margin-top: 10px;
+}
+.smallimg{
+    height: 100px;
+    width: 150px;
+    margin-top: 10px;
+    margin-left: 30px;
+}
+.multivdo{
+    display: flex;
+}
+.text{
+    margin-top: 20px;
+    margin-left: 10px;
+}
+.text2{
+    margin-left: 110px;
+    font-size: 25px;
+}
+/* -------------end of main content-------------- */
+/* -------------tablet form css---------------- */
+.section123{
+    display: none;
+}
+
+.myimg123{ 
+    position: relative;
+    width:100%;
+    height:515px;
+    /* margin-right:-600px; */
+    margin-top: -1000px;
+}
+.smallimg123{
+    height: 200px;
+    width: 90%;
+    margin-top: 10px;
+    margin-left: 30px;
+}
+.multivdo123{
+    height: 300px;
+    width: 50%;
+}
+.text1234{
+    margin-top: 20px;
+    margin-left: 30px;
+    font-size: x-large;
+}
+.text2{
+    margin-left: 110px;
+    font-size: 25px;
+}
+.flex{
+    display: flex;
+    margin-left: -30px;
+  
+}
+/* end of tab css */
+
+/* mobile css */
+.section987{
+    display: none;
+}
+
+.myimg123{ 
+    position: relative;
+    width:100%;
+    height:515px;
+    margin-top: -1000px;
+}
+.smallimg987{
+    height: 200px;
+    width: 90%;
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+.text1234{
+    margin-top: 20px;
+    margin-left: 30px;
+    font-size: x-large;
+}
+.text2{
+    margin-left: 110px;
+    font-size: 25px;
+}
+.flex{
+    display: flex;
+}
+/* end mobile css */
+
+/* -------------responcive------------------ */
+/* ----------for tab--------------- */
+@media screen and (min-width:768px) and (max-width:1324px) {
+    .section123 {
+        display: block;
+    }
+    .section{
+        display: none;
+    }
+    .searchbar{
+        display: none;
+    }
+    iframe{
+        width: 100%;
+    }
+}
+/* ------------for mobile------------- */
+@media screen and (min-width:0px) and (max-width:767px) {
+    .section987 {
+        display: block;
+    }
+    .section{
+        display: none;
+    }
+    .searchbar{
+        display: none;
+    }
+    iframe{
+        width: 100%;
+    }
+}
